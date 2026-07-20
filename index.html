@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+
+    <title>Quentin's Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+        <header>
+            <h1>Quentin's Task Manager</h1>
+            <p>Organize your tasks and stay on track.</p>
+        </header>
+
+        <section class="task-form-section">
+            <form id="taskForm">
+                <label for="taskName">Task Name</label>
+                <input
+                   type="text"
+                   id="taskName"
+                   placeholder="Enter a task"
+                >
+            <label for="priority">Priority</label>
+            <select id="priority">
+                <option value="High">High</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="important">
+                    important
+                </label>
+
+                <label>
+                    <input type="checkbox" id="completed">
+                    completed
+                </label>
+
+            </div>
+            <p id="errorMessage"></p>
+
+            <button type="submit">Add Task</button>
+            </form>
+        </section>
+        <section class="task-list-section">
+
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+                <p id="taskCount">0 tasks</p>
+            </div>
+            <div id="taskmanager"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
